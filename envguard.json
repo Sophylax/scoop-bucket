@@ -1,0 +1,15 @@
+{
+    "version": "0.0.1-test1",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Sophylax/envguard/releases/download/v0.0.1-test1/envguard_0.0.1-test1_windows_amd64.zip",
+            "bin": [
+                "envguard.exe"
+            ],
+            "hash": "170107fceb687504b6214b837a861f5de9b3e7bfaf1c33ab6e8f4abe3ad43f46"
+        }
+    },
+    "homepage": "https://github.com/Sophylax/envguard",
+    "license": "MIT",
+    "description": "Zero-config pre-commit secret scanner for Git repositories."
+}
