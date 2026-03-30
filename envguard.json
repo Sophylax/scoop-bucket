@@ -1,12 +1,12 @@
 {
-    "version": "0.0.1-test1",
+    "version": "0.1.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Sophylax/envguard/releases/download/v0.0.1-test1/envguard_0.0.1-test1_windows_amd64.zip",
+            "url": "https://github.com/Sophylax/envguard/releases/download/v0.1.0/envguard_0.1.0_windows_amd64.zip",
             "bin": [
                 "envguard.exe"
             ],
-            "hash": "170107fceb687504b6214b837a861f5de9b3e7bfaf1c33ab6e8f4abe3ad43f46"
+            "hash": "beab7076a1c1616f85fa84daedb7de71b4a8941a5711e9e8ad13dcfa3c573b32"
         }
     },
     "homepage": "https://github.com/Sophylax/envguard",
